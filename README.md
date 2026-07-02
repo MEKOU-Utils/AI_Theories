@@ -2,14 +2,19 @@
 
 
 実験の根幹：ーーーーー
+
 CPG、RSAになるかなと
 
-
 CPG（central pattern generator）:
+
 https://www.sciencedirect.com/science/article/abs/pii/S0893608008000804
+
 Learning to Exploit Elastic Actuators for Quadruped Locomotion
+
 RSA:
+
 AIの行列に別行列との相関があるかどうか調べる手法
+
 https://arxiv.org/pdf/2102.08931
 fftの採用理由とかがここら辺
 SayCan:似た手法？
